@@ -1,6 +1,6 @@
 # Olá, sou o/a Jony 👋
 
-Profissional de informática com experiência em programação e muito interesse em **bases de dados** e : modelação, SQL e otimização. Estou sempre a aprender coisas novas.
+Profissional de informática com experiência em programação e muito interesse em **bases de dados** : modelação, SQL e otimização. Estou sempre a aprender coisas novas.
 
 ## 🛠️ Competências
 
