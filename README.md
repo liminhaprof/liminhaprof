@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá, sou o/a Jony 👋
 
-<!--
-**liminhaprof/liminhaprof** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Profissional de informática com experiência em programação e muito interesse em **bases de dados** e : modelação, SQL e otimização. Estou sempre a aprender coisas novas.
 
-Here are some ideas to get you started:
+## 🛠️ Competências
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## 📂 Projetos em destaque
+
+| Projeto | O que mostra |
+|---|---|
+| [biblioteca-postgres](https://github.com/liminhaprof/biblioteca-postgres) | Modelação relacional (3FN), SQL avançado, triggers, índices |
+| *(próximo)* `loja-sql` | Consultas analíticas sobre vendas, com funções de janela |
+| *(próximo)* `bd-python-api` | Aplicação Python ligada a uma base de dados |
+
+## 📫 Contacto
+
+- Email: jonydias.flavi@gmail.com
