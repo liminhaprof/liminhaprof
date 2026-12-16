@@ -14,6 +14,7 @@ Profissional de informática com experiência em programação e muito interesse
 | Projeto | O que mostra |
 |---|---|
 | [biblioteca-postgres](https://github.com/liminhaprof/biblioteca-postgres) | Modelação relacional (3FN), SQL avançado, triggers, índices |
+| [loja-api-postgres](https://github.com/liminhaprof/loja-api-postgres) | FastAPI, PostgreSQL, Docker |
 | *(próximo)* `loja-sql` | Consultas analíticas sobre vendas, com funções de janela |
 | *(próximo)* `bd-python-api` | Aplicação Python ligada a uma base de dados |
 
