@@ -1,4 +1,4 @@
-# Olá, sou o/a Jony 👋
+# Olá, sou o Jony 👋
 
 Profissional de informática com experiência em programação e muito interesse em **bases de dados** : modelação, SQL e otimização. Estou sempre a aprender coisas novas.
 
